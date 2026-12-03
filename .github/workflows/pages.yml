@@ -1,0 +1,41 @@
+# Deploys the site to GitHub Pages. Manual trigger only.
+# Before first use: Settings → Pages → Source = "GitHub Actions".
+# Action versions checked Dec 2026 against GitHub's docs; re-check if a run fails.
+name: Deploy to GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Project site at github.com/irachandra/portfolio is served from /portfolio/.
+      # Use BASE=/ instead if you move to a custom domain.
+      - run: npm run build
+        env:
+          BASE: /portfolio/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
