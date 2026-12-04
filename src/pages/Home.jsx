@@ -73,6 +73,16 @@ export default function Home() {
             <div className="d">My evaluation of five AI coding assistants influenced leaders' choice of spec-driven development with Kiro as the division standard. Taught a multi-session prompt engineering series to 200+ engineers.</div>
           </li>
         </ul>
+
+        <details className="more" style={{ marginTop: "1.5rem" }}>
+          <summary>Details: COBOL, CARRIE, AI enablement</summary>
+          <h3>AI-assisted COBOL modernization</h3>
+          <p>Single-handedly replaced three COBOL mainframe programs with a Java service that reproduces the mainframe's 11-return-code contract, so the downstream loan pipeline was reused with zero new integration code. AI-generated changes sometimes drifted from legacy behavior, and a silent change in mortgage servicing code is a real risk, so I designed a spec-driven agent workflow where the AI flags ambiguities, routes them to the tech lead and logs every approved change. Delivered two weeks early and beyond the committed scope, and it reached production.</p>
+          <h3>CARRIE</h3>
+          <p>A framework that lets any team launch AI agents without starting from scratch; its first proof of concept sits behind Loan Central, an internal loan-servicing chatbot. I built its UI, configurable agents and tools, and chat context management, and led its leadership demos. I split it into an installable plugin package with a 7-part developer guide so teams add their own agents without forking it, designed its 11-table conversation data model for audit, and wrote the Python port of the enterprise logging library it depends on (7,617 lines, 402 tests). I chose to build human-in-the-loop into CARRIE over adopting the AWS Strands SDK: cheaper, a better fit and more flexible.</p>
+          <h3>AI enablement</h3>
+          <p>Piloted five AI coding assistants (GPT, Claude, GitHub Copilot, Amazon Q Developer and Kiro) and presented the findings to engineering leaders. Wrote org-wide guidance on when AI should and shouldn't be used, and built a reusable prompt engineering library for the Investor Reporting division. Talks at the Freddie Mac Developer Forum: Prompt Engineering Fundamentals (200+ engineers), Advanced Prompt Engineering, Meta Prompting Techniques, AI Workflow Automation, Generative AI for Software Engineering, and a GitHub Copilot Enterprise demonstration.</p>
+        </details>
       </div>
     </section>
 
@@ -99,14 +109,20 @@ export default function Home() {
     <section id="experience" aria-labelledby="experience-h">
       <h2 className="section-label" id="experience-h">Experience</h2>
       <ul className="xp">
-        <li><span className="yr">2023 – now</span><span><strong>Freddie Mac</strong> <span className="role">· Software Developer.</span> AI products and AI enablement; Spring Boot services replacing COBOL; Angular modernization. Mentored two early-career engineers.</span></li>
+        <li><span className="yr">2023 – now</span><span><strong>Freddie Mac</strong> <span className="role">· Software Developer.</span> AI products and AI enablement; Spring Boot services replacing COBOL; a Playwright regression suite; Angular modernization. Mentored two early-career engineers.</span></li>
         <li><span className="yr">2023 – 2025</span><span><strong>ArgusAI</strong> <span className="role">· Designer &amp; Engineer, part-time.</span> Launched an AI admissions platform to a 2,000+ student beta; designed 100+ screens and built the student-facing platform.</span></li>
         <li><span className="yr">2022</span><span><strong>Tricentis</strong> <span className="role">· Frontend Development Intern.</span> Components for the company's first enterprise design system.</span></li>
         <li><span className="yr">2022</span><span><strong>UNC Computer Science Experience Lab</strong> <span className="role">· Workshop Lead.</span> Taught Figma, accessibility and HTML/CSS.</span></li>
-        <li><span className="yr">2021 – 2022</span><span><strong>App Team Carolina</strong> <span className="role">· iOS Developer.</span> Two App Store apps, including Bubbly, a brain-training game for children with Cortical Visual Impairment.</span></li>
+        <li><span className="yr">2021 – 2022</span><span><strong>App Team Carolina</strong> <span className="role">· iOS Developer.</span> Two App Store apps, including Bubbly, a brain-training game for children with Cortical Visual Impairment. Defined the MVP and ran alpha and beta testing.</span></li>
         <li><span className="yr">2020 – 2022</span><span><strong>UNC Computer Science</strong> <span className="role">· Teaching and Learning Assistant.</span> Tutored 200+ students in Java and object-oriented design.</span></li>
-        <li><span className="yr">2020 – 2021</span><span><strong>UNC Blue Sky Innovations</strong> <span className="role">· UX Designer.</span> COVID-19 testing app for the campus.</span></li>
+        <li><span className="yr">2020 – 2021</span><span><strong>UNC Blue Sky Innovations</strong> <span className="role">· UX Designer.</span> COVID-19 testing app for the campus, and privacy-first screens for AI mask-detection kiosks.</span></li>
       </ul>
+
+      <details className="more" style={{ marginTop: "1.5rem" }}>
+        <summary>Details: ArgusAI</summary>
+        <p>An early-stage AI admissions startup; I worked directly with the founder. I designed 100+ screens (desktop and mobile) for onboarding, assessment and AI proctoring, then built the student-facing platform where students take tests, see their scores and get matched to universities. I set product direction and feature priorities with the founder for its launch to a 2,000+ student beta.</p>
+        <p>In usability tests with 100 students, 75% or more asked how they'd been matched. I built AI match explanations and profile customization in response: nearly 1,300 beta students customized their profiles, and 85% of them explored the match explanations. The trade-off throughout was balancing what schools needed from the platform against the experience of students in a high-stakes process.</p>
+      </details>
 
       <h3 className="sub">Education</h3>
       <ul className="xp">

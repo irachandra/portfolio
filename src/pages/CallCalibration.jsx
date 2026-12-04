@@ -42,7 +42,7 @@ export default function CallCalibration() {
       </ul>
 
       <h2>What's next</h2>
-      <p>Fix the performance issues in the code, and test whether the grading prompt holds up for other teams' needs. The lesson we wrote down: prompt tuning isn't a launch task. It takes sustained iteration, and model changes have to be planned for.</p>
+      <p>Fix the performance issues in the code, and test whether the grading prompt holds up for other teams' needs. The lessons we wrote down: prompt tuning isn't a launch task, it takes sustained iteration; human oversight and risk controls matter; automated tests are what make upgrades safe; and model changes have to be planned for.</p>
 
       <details className="more">
         <summary>Details: stack, how it works, decisions</summary>
@@ -52,6 +52,10 @@ export default function CallCalibration() {
           <dd>Python 3.11, Flask, LangGraph, self-hosted Whisper, FredAI (Freddie Mac's internal OpenAI-compatible LLM), PostgreSQL, Kubernetes on AWS, Angular</dd>
           <dt>Status</dt>
           <dd>In production since January 2026. Release 3 live since August 2026.</dd>
+          <dt>Used by</dt>
+          <dd>The whole business operations team that reviews servicer calls, and its reports</dd>
+          <dt>Measured by</dt>
+          <dd>The goal going in was coverage: a broad set of graded calls instead of a small hand-graded sample. Time saved was measured after launch.</dd>
           <dt>Role</dt>
           <dd>I acted as product manager, designer and developer: gathered the analytics needs with the business users, got the screens approved with the designers, and delivered beyond the planned scope within the promised timeframe.</dd>
         </dl>
@@ -62,7 +66,7 @@ export default function CallCalibration() {
         <h3>Decisions and trade-offs</h3>
         <ol className="decisions">
           <li><span className="what">Don't trust the model's arithmetic.</span><p>Every response is validated against a JSON Schema and totals are recomputed in code. Invalid responses are flagged but still stored, so no call's data is lost. Cost: flagged results need a person to look at them.</p></li>
-          <li><span className="what">Version every prompt.</span><p>Every result traces back to the exact prompt that produced it, with a rule for when results from different versions can be compared. Cost: older results aren't always comparable.</p></li>
+          <li><span className="what">Version every prompt.</span><p>Prompts are registered at startup with a version and use case and stored in full, so every result traces back to the exact prompt that produced it, with a rule for when results from different versions can be compared. Cost: older results aren't always comparable.</p></li>
           <li><span className="what">Make onboarding configuration, not code.</span><p>A directory group maps to a use case, so each business unit sees only its own data and a new group needs no code change. Cost: access rules need the same review as code.</p></li>
           <li><span className="what">Quarantine, don't delete.</span><p>Audio files that fail processing are set aside for manual recovery instead of being dropped.</p></li>
         </ol>

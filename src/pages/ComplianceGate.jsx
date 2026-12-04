@@ -50,10 +50,12 @@ export default function ComplianceGate() {
           <dd>Python, Ed25519 signing, RFC 8785 JSON canonicalization, SQLite, Bitbucket pull-request integration, Kiro, Gradle, Docker</dd>
           <dt>Recognition</dt>
           <dd>3rd of 40+ teams at Freddie Mac's Single-Family Code Jam 2026, recognized for implementation strength and a demo-ready result</dd>
+          <dt>Measured by</dt>
+          <dd>Pull-request review time, and whether each failure is valid: a real issue in the code, a mistake by the tool, or a steering file that's stale, wrong or not relevant. On my team it flags real issues several times a day and rarely flags wrongly.</dd>
         </dl>
 
         <h3>How it works</h3>
-        <p>The workstation record is bound to the reviewed commit and signed with Ed25519; the private key never leaves the signing service, and the author comes from the authenticated caller, not the record. When the pull request opens, a seven-stage, fail-closed check verifies the record, re-fetches the current rules and re-runs them on the actual diff. A pull request that references no standards is still graded against the full active rule set, which closes the obvious way around it.</p>
+        <p>The workstation record is bound to the reviewed commit and signed with Ed25519; the private key never leaves the signing service, and the author comes from the authenticated caller, not the record. When the pull request opens, a seven-stage, fail-closed check verifies the record, re-fetches the current rules and re-runs them on the actual diff. A pull request that references no standards is still graded against the full active rule set, which closes the obvious way around it. The adoption dashboard tracks gate health, failures by stage and the most-failed rules over 24 hours, 7 days and 30 days, with no field that identifies a developer.</p>
 
         <h3>Decisions and trade-offs</h3>
         <ol className="decisions">

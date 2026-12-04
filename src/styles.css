@@ -314,6 +314,7 @@ details.more > summary:hover { text-decoration: underline; text-underline-offset
 details.more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 details.more[open] { padding-bottom: 1.5rem; }
 details.more .meta { margin-top: 0.5rem; }
+details.more p { max-width: 68ch; }
 
 /* notes */
 .section-intro { margin: -0.4rem 0 1.6rem; max-width: var(--text); color: var(--muted); font-size: 1.02rem; }

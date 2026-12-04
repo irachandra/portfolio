@@ -49,8 +49,13 @@ export default function LuxStudio() {
           <dt>Stack</dt>
           <dd>Angular 19, TypeScript, RxJS, D3.js, Playwright, Python and Flask, Docker, Gradle, Kubernetes on AWS, LLM code generation and vision (GPT-4.1 via FredAI, Freddie Mac's internal LLM)</dd>
           <dt>Used by</dt>
-          <dd>About 45 people across the Single-Family Servicing division, including the full design team</dd>
+          <dd>About 45 people across the Single-Family Servicing division, including the full design team. It serves four groups: designers prototype with the real components and need no Angular; developers get a working component from a layout in seconds; product teams share clickable prototypes instead of screenshots; and new team members learn the component library visually.</dd>
+          <dt>Measured by</dt>
+          <dd>Time from a requirement to a screen the product owner signs off on. That had taken up to a month; it can now happen in as little as two days, though it varies.</dd>
         </dl>
+
+        <h3>Before Lux Studio</h3>
+        <p>Designers prototyped in Justinmind and Figma with CSS look-alikes of the company's components, and some analysts had started sharing AI-generated screens that didn't match the production components at all.</p>
 
         <h3>Features</h3>
         <p>88+ production Angular components across 3 supported versions of the design system. Multi-page prototypes with screen linking, a full-screen play mode, 50-step undo and a per-column data editor, so non-technical users never touch JSON. 23 real-time checks cover form fields, layout, accessibility and component usage, and each one jumps straight to the problem. An AI vision pipeline turns any UI screenshot into an editable component tree. It also hosts the official component documentation developers use: 55 interactive pages covering 30+ component packages.</p>
