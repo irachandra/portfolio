@@ -6,15 +6,15 @@ export const NOTES = [
   {
     slug: "team-not-laptop",
     title: "Build AI for the team, not the laptop",
-    dek: "A post on running a company with agents made me look at my own projects. Here's what held up.",
+    dek: "Personal AI chats don't compound. Shared context, shared agents and someone checking them do.",
     body: [
-      "A post I read this week argued that personal AI chats don't compound: what one person works out isn't there for the next. Its answer was shared context, a few shared agents that each do one job for many people, and someone checking them. Reading it, I recognized the projects of mine that worked.",
+      "Most AI use at work still happens in personal chats, and personal chats don't compound: what one person works out isn't there for the next. What compounds is shared context, a few shared agents that each do one job for many people, and someone checking them. The projects of mine that worked follow that pattern.",
       "Shared context. Compliance Gate checks code against the org-wide steering files our coding agents load, so people and agents work from one set of standards. When a check fails because a standard is stale or irrelevant, that goes back to the group that owns the files, so the shared context improves instead of drifting.",
       "One job, many users, someone checking. Call Calibration is built as one grading pipeline that more teams can join: a new business unit is a configuration change, each team sees only its own data, and a person reviews a sample before anyone acts on a grade. Lux Studio replaced a loop where designers kept drawing look-alike components with one tool the whole division builds on.",
       "Run on events, not on memory. Compliance Gate doesn't wait for someone to ask. It runs on every pull request.",
       "Access is a design decision. In Call Calibration, a directory group decides what each team can see, and those rules get the same review as code. In CARRIE, every database tool is read-only.",
       "Start in the shadows. Compliance Gate posts its verdict but stays advisory until its failures have been confirmed, and Call Calibration's grades never feed a loan decision.",
-      "Own the context. Call Calibration versions every prompt, so each result traces back to what produced it, and we plan for model changes instead of assuming the model stays put. Of the post's lines, “rent the intelligence, own the context” is the one I'd bet on.",
+      "Own the context, not the model. Models will keep changing, so the lasting asset is the context and checks around them. Call Calibration versions every prompt, so each result traces back to what produced it, and we plan for model changes instead of assuming the model stays put.",
       "The idea I've done least with is evals that rerun on every change. Schema checks and versioned prompts catch a lot, but they aren't a test set. That's where I'd start next.",
     ],
   },
