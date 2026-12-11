@@ -6,6 +6,8 @@ import { withProjectLinks } from "../components/ProjectText.jsx";
 export const NOTES = [
   {
     slug: "whats-missing",
+    date: "July 2026",
+    updated: "December 2026",
     title: "Start with what's missing, not the ticket",
     dek: "Some of my best work started with a gap I noticed, not a request someone filed.",
     body: [
@@ -16,6 +18,7 @@ export const NOTES = [
   },
   {
     slug: "team-not-laptop",
+    date: "December 2026",
     title: "Build AI for the team, not the laptop",
     dek: "Personal AI chats don't compound. Shared context, shared agents and someone checking them do.",
     body: [
@@ -30,6 +33,7 @@ export const NOTES = [
   },
   {
     slug: "human-checkpoints",
+    date: "March 2026",
     title: "Human checkpoints are a product decision",
     dek: "Where a person reviews AI output is part of the design, not a safety net added at the end.",
     body: [
@@ -43,6 +47,7 @@ export const NOTES = [
   },
   {
     slug: "standards-not-developers",
+    date: "December 2026",
     title: "Audit the standards, not the developer",
     dek: "How we made AI-assisted code auditable without watching how anyone writes it.",
     body: [
@@ -54,6 +59,7 @@ export const NOTES = [
   },
   {
     slug: "smallest-job",
+    date: "January 2026",
     title: "Give the model the smallest job",
     dek: "The parts of a product that must be the same every time shouldn't be generated.",
     body: [
@@ -96,7 +102,7 @@ export function Note() {
       <p className="crumbs"><Link to="/notes">Notes</Link></p>
       <div className="cs-head">
         <h1>{n.title}</h1>
-        <p className="role-line">December 2026</p>
+        <p className="role-line">{n.date}{n.updated && ` · Updated ${n.updated}`}</p>
         <p className="summary">{n.dek}</p>
       </div>
       <div className="note-body" style={{ marginTop: "2rem" }}>
