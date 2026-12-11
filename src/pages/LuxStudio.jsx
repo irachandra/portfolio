@@ -41,7 +41,7 @@ export default function LuxStudio() {
       <p>After one working session, an analyst linked 10+ screens and presented the full flow to leadership.</p>
 
       <h3>How it spread</h3>
-      <p>It started as a pilot with 6 teams. What took it to the whole division wasn't a feature. It was demos: I showed senior leaders, the design-system team, developer forums and other teams what they could build with it. Instead of designers redrawing look-alikes of the company's components, about 87 people across the division now build on one shared tool, including the full design team and many product owners and analysts.</p>
+      <p>It started as a pilot with 6 teams. What took it to the whole division wasn't a feature. It was demos: I showed senior leaders, the design-system team, developer forums and other teams what they could build with it. Instead of designers redrawing look-alikes of the company's components, 12 teams across the division now build on one shared tool.</p>
 
       <h2>Not built, and why</h2>
       <ul className="notbuilt">
@@ -64,7 +64,7 @@ export default function LuxStudio() {
           <dt>Stack</dt>
           <dd>Angular 19, TypeScript, RxJS, D3.js, Playwright, Python and Flask, Docker, Gradle, Kubernetes on AWS, LLM code generation and vision (GPT-4.1 via FredAI, Freddie Mac's internal LLM)</dd>
           <dt>Used by</dt>
-          <dd>About 87 people across the Single-Family Servicing division, including the full design team and many product owners and analysts. It serves four groups: designers prototype with the real components and need no Angular; developers get a working component from a layout in seconds; product teams share clickable prototypes instead of screenshots; and new team members learn the component library visually.</dd>
+          <dd>12 teams across the Single-Family Servicing division. It serves four groups: designers prototype with the real components and need no Angular; developers get a working component from a layout in seconds; product teams share clickable prototypes instead of screenshots; and new team members learn the component library visually.</dd>
           <dt>Measured by</dt>
           <dd>Time from a requirement to a screen the product owner signs off on, plus design-to-development and developer build time (see What happened).</dd>
         </dl>

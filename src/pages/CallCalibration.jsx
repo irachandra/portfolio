@@ -13,7 +13,7 @@ export default function CallCalibration() {
         <p className="role-line">Freddie Mac · Lead developer · Nov 2025 – present</p>
         <p className="summary">An AI pipeline that grades mortgage collection calls, built so a compliance team can check every grade it gives.</p>
         <ul className="tags" aria-label="Results">
-          <li>45 → 292 calls a month</li>
+          <li>6.5× monthly call review volume</li>
           <li>23 hours a month saved</li>
           <li>18% of 1,065 calls flagged</li>
         </ul>
