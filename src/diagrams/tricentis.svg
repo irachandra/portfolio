@@ -1,0 +1,30 @@
+<svg viewBox="0 0 360 386" role="img" aria-labelledby="tc-t tc-d" xmlns="http://www.w3.org/2000/svg">
+<title id="tc-t">Configurations proof of concept</title>
+<desc id="tc-d">Today a tester duplicates and edits a test run by hand for every configuration. In the proposed flow, the tester defines the test run once, attaches a configuration set (for example 3 laptops, 4 CPUs, 4 RAM sizes, 4 SSD sizes and 4 languages), the tool generates every combination (768 in that example), and the tester bulk-edits variables and sets who can see them.</desc>
+<defs><marker id="tc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="d-arrowhead"/></marker></defs>
+<rect x="3" y="158" width="250" height="66" rx="8" class="d-group"/>
+<text x="249" y="158" class="d-grouplabel" text-anchor="end" dy="-3">the step the PoC automates</text>
+<rect x="8" y="8" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="30" class="d-title">Test run</text>
+<text x="20" y="49" class="d-sub">defined once</text>
+<line x1="36" y1="62" x2="36" y2="84" class="d-line" marker-end="url(#tc-a)"/>
+<line x1="248" y1="35.0" x2="256" y2="35.0" class="d-line d-dash" marker-end="url(#tc-a)"/>
+<rect x="258" y="13.0" width="98" height="44" rx="6" class="d-note"/>
+<text x="266" y="33.0" class="d-notetext">today: copy +</text>
+<text x="266" y="48.0" class="d-notetext">edit by hand</text>
+<rect x="8" y="86" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="108" class="d-title">Configuration set</text>
+<text x="20" y="127" class="d-sub">laptop · CPU · RAM · SSD · language</text>
+<line x1="36" y1="140" x2="36" y2="162" class="d-line" marker-end="url(#tc-a)"/>
+<rect x="8" y="164" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="186" class="d-title">Generate runs</text>
+<text x="20" y="205" class="d-sub">3 × 4 × 4 × 4 × 4 = 768</text>
+<line x1="36" y1="218" x2="36" y2="240" class="d-line" marker-end="url(#tc-a)"/>
+<rect x="8" y="242" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="264" class="d-title">Bulk edit</text>
+<text x="20" y="283" class="d-sub">many variables at once</text>
+<line x1="36" y1="296" x2="36" y2="318" class="d-line" marker-end="url(#tc-a)"/>
+<rect x="8" y="320" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="342" class="d-title">Visibility</text>
+<text x="20" y="361" class="d-sub">who sees which variables</text>
+</svg>

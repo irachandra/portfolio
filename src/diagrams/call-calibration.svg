@@ -1,0 +1,42 @@
+<svg viewBox="0 0 360 542" role="img" aria-labelledby="cc-t cc-d" xmlns="http://www.w3.org/2000/svg">
+<title id="cc-t">Call Calibration pipeline</title>
+<desc id="cc-d">Call audio is transcribed on-prem with self-hosted Whisper, PII is removed by a redaction step before the grading model sees any text, an LLM grades the transcript with a versioned prompt, the response is validated against a JSON Schema and totals are recomputed in code, results are stored in PostgreSQL, and a reporting API feeds an Angular UI with Excel export. Failed audio files are quarantined; invalid LLM responses are flagged but still stored.</desc>
+<defs><marker id="cc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="d-arrowhead"/></marker></defs>
+<rect x="3" y="80" width="250" height="144" rx="8" class="d-group"/>
+<text x="249" y="80" class="d-grouplabel" text-anchor="end" dy="-3">before the grading LLM</text>
+<rect x="8" y="8" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="30" class="d-title">Call audio</text>
+<text x="20" y="49" class="d-sub">from a shared document library</text>
+<line x1="36" y1="62" x2="36" y2="84" class="d-line" marker-end="url(#cc-a)"/>
+<rect x="8" y="86" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="108" class="d-title">Transcribe</text>
+<text x="20" y="127" class="d-sub">self-hosted Whisper, on-prem</text>
+<line x1="36" y1="140" x2="36" y2="162" class="d-line" marker-end="url(#cc-a)"/>
+<line x1="248" y1="113.0" x2="256" y2="113.0" class="d-line d-dash" marker-end="url(#cc-a)"/>
+<rect x="258" y="91.0" width="98" height="44" rx="6" class="d-note"/>
+<text x="266" y="111.0" class="d-notetext">failed audio</text>
+<text x="266" y="126.0" class="d-notetext">→ quarantine</text>
+<rect x="8" y="164" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="186" class="d-title">Redact PII</text>
+<text x="20" y="205" class="d-sub">dedicated redaction step</text>
+<line x1="36" y1="218" x2="36" y2="240" class="d-line" marker-end="url(#cc-a)"/>
+<rect x="8" y="242" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="264" class="d-title">Grade</text>
+<text x="20" y="283" class="d-sub">LLM + versioned prompt</text>
+<line x1="36" y1="296" x2="36" y2="318" class="d-line" marker-end="url(#cc-a)"/>
+<rect x="8" y="320" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="342" class="d-title">Validate</text>
+<text x="20" y="361" class="d-sub">JSON Schema · totals in code</text>
+<line x1="36" y1="374" x2="36" y2="396" class="d-line" marker-end="url(#cc-a)"/>
+<line x1="248" y1="347.0" x2="256" y2="347.0" class="d-line d-dash" marker-end="url(#cc-a)"/>
+<rect x="258" y="325.0" width="98" height="44" rx="6" class="d-note"/>
+<text x="266" y="345.0" class="d-notetext">invalid</text>
+<text x="266" y="360.0" class="d-notetext">→ flag, keep</text>
+<rect x="8" y="398" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="420" class="d-title">Store</text>
+<text x="20" y="439" class="d-sub">PostgreSQL · prompt versions</text>
+<line x1="36" y1="452" x2="36" y2="474" class="d-line" marker-end="url(#cc-a)"/>
+<rect x="8" y="476" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="498" class="d-title">Report</text>
+<text x="20" y="517" class="d-sub">REST API → Angular UI → Excel</text>
+</svg>

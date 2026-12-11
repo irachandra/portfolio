@@ -1,0 +1,34 @@
+<svg viewBox="0 0 360 464" role="img" aria-labelledby="lx-t lx-d" xmlns="http://www.w3.org/2000/svg">
+<title id="lx-t">Lux Studio flow</title>
+<desc id="lx-d">Users drag real production components onto a canvas, using templates and wiring screens into flows. A validation engine checks the design against UX guidelines. On export, the HTML is generated deterministically from the layout, and an LLM, given the component API docs, writes only the TypeScript class. The result is an Angular component.</desc>
+<defs><marker id="lx-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="d-arrowhead"/></marker></defs>
+<rect x="3" y="314" width="250" height="66" rx="8" class="d-group"/>
+<text x="249" y="314" class="d-grouplabel" text-anchor="end" dy="-3">only LLM step in export</text>
+<rect x="8" y="8" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="30" class="d-title">Component library</text>
+<text x="20" y="49" class="d-sub">production Angular components</text>
+<line x1="36" y1="62" x2="36" y2="84" class="d-line" marker-end="url(#lx-a)"/>
+<rect x="8" y="86" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="108" class="d-title">Canvas</text>
+<text x="20" y="127" class="d-sub">drag-drop · templates · wiring</text>
+<line x1="36" y1="140" x2="36" y2="162" class="d-line" marker-end="url(#lx-a)"/>
+<rect x="8" y="164" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="186" class="d-title">Validate</text>
+<text x="20" y="205" class="d-sub">checks against UX guidelines</text>
+<line x1="36" y1="218" x2="36" y2="240" class="d-line" marker-end="url(#lx-a)"/>
+<line x1="248" y1="191.0" x2="256" y2="191.0" class="d-line d-dash" marker-end="url(#lx-a)"/>
+<rect x="258" y="169.0" width="98" height="44" rx="6" class="d-note"/>
+<text x="266" y="189.0" class="d-notetext">rule broken</text>
+<text x="266" y="204.0" class="d-notetext">→ fix first</text>
+<rect x="8" y="242" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="264" class="d-title">Export HTML</text>
+<text x="20" y="283" class="d-sub">deterministic, no LLM</text>
+<line x1="36" y1="296" x2="36" y2="318" class="d-line" marker-end="url(#lx-a)"/>
+<rect x="8" y="320" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="342" class="d-title">Write TypeScript</text>
+<text x="20" y="361" class="d-sub">LLM + component API docs</text>
+<line x1="36" y1="374" x2="36" y2="396" class="d-line" marker-end="url(#lx-a)"/>
+<rect x="8" y="398" width="240" height="54" rx="6" class="d-box"/>
+<text x="20" y="420" class="d-title">Angular component</text>
+<text x="20" y="439" class="d-sub">ready for developers</text>
+</svg>
