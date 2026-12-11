@@ -10,7 +10,7 @@ export default function LuxStudio() {
 
       <div className="cs-head">
         <h1>Lux Studio</h1>
-        <p className="role-line">Freddie Mac · Sole owner of product, design and code · Built from zero</p>
+        <p className="role-line">Freddie Mac · Led product, design, and development from 0 to 1</p>
         <p className="summary">A drag-and-drop tool where analysts, designers and product owners build screens from the company's real production components and export working Angular code.</p>
         <ul className="tags" aria-label="Results">
           <li>47% less design-to-dev time</li>
@@ -34,8 +34,8 @@ export default function LuxStudio() {
       <h2>What happened</h2>
       <p>Three different measures improved:</p>
       <ul>
-        <li><strong>Design-to-development time, end to end:</strong> down 47%.</li>
-        <li><strong>Developer build time, from the code export:</strong> down 63%. Developers no longer match a design's components by hand, so a screen that took about a week to build now takes about two days.</li>
+        <li>The full workflow took <strong>47% less time</strong>, from initial design through product owner approval to an implemented screen.</li>
+        <li>With code export, developers spent <strong>63% less time</strong> turning an approved design into working code and integrating it into the production codebase.</li>
         <li><strong>Requirement to a screen the product owner signs off on:</strong> from up to a month to as little as two days, though it varies.</li>
       </ul>
       <p>After one working session, an analyst linked 10+ screens and presented the full flow to leadership.</p>
