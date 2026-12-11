@@ -26,7 +26,7 @@ export default function ArgusAI() {
       <p>Based on the tests, I designed and built match explanations so students could see why a school matched them, and profile editing controls so they could update the information behind their matches.</p>
 
       <h2>What happened</h2>
-      <p>The updated experience reduced onboarding drop-off by 28%. Personalized explanations drove 65% of students to explore why universities were recommended.</p>
+      <p>I shipped profile customization based on student feedback, and onboarding drop-off fell by 28% after the update. Personalized explanations drove 65% of students to explore why universities were recommended.</p>
 
       <h2>Not built, and why</h2>
       <ul className="notbuilt">

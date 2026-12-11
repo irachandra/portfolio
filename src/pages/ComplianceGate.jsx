@@ -24,7 +24,7 @@ export default function ComplianceGate() {
 
       <h2>What I recommended and built</h2>
       <p>I helped shape the trust model and privacy approach, focusing on how we could verify which standards applied without tracking individual developers or collecting their prompts and code. Governance only works if developers will live with it: a tool that logs prompts or keystrokes would answer the audit question and lose the developers.</p>
-      <p>So the design proves the standards, not the person. It records only which standards a session loaded, by ID and version, and re-checks every pull request live against today's rules, so a rule change applies at once. It checks against the same org-wide steering files the coding agents load, so people and agents are held to one shared set of standards.</p>
+      <p>I designed the audit model to log only the IDs and versions of the engineering standards each coding session loads for use. The tool separately checks every pull request against the current rules, so changes take effect immediately. Coding agents and pull-request checks use the same org-wide steering files.</p>
 
       <figure className="diagram">
         <Diagram name="compliance-gate" />
